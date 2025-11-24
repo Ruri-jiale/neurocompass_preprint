@@ -1,0 +1,25 @@
+
+NeuroCompass vs FSL BET - Dice Coefficient Analysis
+================================================
+
+Analysis Date: 2025-11-18 02:17:27
+Number of Subjects: 5
+
+Dice Coefficient Statistics:
+---------------------------
+Mean: 0.8592 ± 0.0283
+Median: 0.8681
+Range: 0.8191 - 0.8874
+
+Volume Ratio Statistics:
+------------------------
+Mean: 1.0346 ± 0.0124
+
+Quality Assessment:
+------------------
+Excellent (Dice ≥ 0.8): 5/5 subjects
+Good (0.6 ≤ Dice < 0.8): 0/5 subjects
+Fair (Dice < 0.6): 0/5 subjects
+
+Note: This analysis is part of the NeuroCompass Version 1.0 pilot study.
+For complete methodology and implementation details, see the associated publication.

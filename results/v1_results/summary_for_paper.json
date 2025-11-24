@@ -1,0 +1,71 @@
+{
+  "overlap_metrics": {
+    "dice": {
+      "mean": 0.859245127155676,
+      "std": 0.028298244568012203,
+      "median": 0.8680513195217863,
+      "minimum": 0.8190537488904993,
+      "maximum": 0.887396611696366
+    },
+    "jaccard": {
+      "mean": 0.7540797611244503,
+      "std": 0.04307466698231438,
+      "median": 0.7668645535723944,
+      "minimum": 0.6935571776624018,
+      "maximum": 0.7975857534007365
+    },
+    "volume_ratio": {
+      "mean": 1.0345893683833451,
+      "std": 0.012392279562623782,
+      "median": 1.0364896814265678,
+      "minimum": 1.0138304657185395,
+      "maximum": 1.0467034649807363
+    },
+    "hd95_mm": {
+      "mean": 29.14413124084473,
+      "std": 5.692049806794101,
+      "median": 28.3427677154541,
+      "minimum": 22.696365356445312,
+      "maximum": 37.12143402099609
+    },
+    "assd_mm": {
+      "mean": 7.611365032196045,
+      "std": 1.4164297867445195,
+      "median": 7.0419511795043945,
+      "minimum": 6.426695823669434,
+      "maximum": 10.027915000915527
+    }
+  },
+  "timing": {
+    "FSL_BET_CPU": {
+      "mean": 5.7618307113647464,
+      "std": 2.4577006857264867,
+      "median": 4.252448081970215,
+      "minimum": 3.943049669265747,
+      "maximum": 9.521763801574709
+    },
+    "NeuroCompass_GPU": {
+      "mean": 6.154729,
+      "std": 0.23592571519018427,
+      "median": 6.134166,
+      "minimum": 5.91415,
+      "maximum": 6.477124
+    }
+  },
+  "nc_cpu_only": {
+    "mean": 11.518742,
+    "std": 1.2229359209316737,
+    "median": 10.894069,
+    "minimum": 10.381966,
+    "maximum": 13.342135
+  },
+  "provenance": {
+    "dice_csv": "results/v1_results/dice_evaluation_results.csv",
+    "dice_csv_sha256": "70c1c4d19f30fa81efcc489b2c2c4ff595d54e8293880354a0c5cbabd0babbc0",
+    "timing_csv": "results/v1_results/unified_bet_benchmark_results.csv",
+    "timing_csv_sha256": "c8d0c3412bf7c694531ed902cf32a64a0b43e3d5650fd35e7a2b9fcdaf470b9b",
+    "cpu_only_csv": "results/v1_results/bet_symlink_test_neurocompass.csv",
+    "cpu_only_csv_sha256": "47884dc806973e94034e56de6d27cf07e57a645221d5c14f341a4184d6b8e9ef",
+    "generated_at_utc": "2025-11-18T11:59:08.756953+00:00"
+  }
+}

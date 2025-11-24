@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+title: "NeuroCompass Preprint Repository: Analysis and Benchmarking Framework"
+message: "If you use the analysis scripts, metrics, or results from this repository, please cite the NeuroCompass preprint."
+type: software
+
+authors:
+  - family-names: Chen
+    given-names: Jiale
+    affiliation: "Independent Researcher"
+    email: "jlchen7080@gmail.com"
+    orcid: "https://orcid.org/0009-0008-3902-9675"
+
+repository-code: "https://github.com/Ruri-jiale/neurocompass_preprint"
+license: "MIT"
+
+abstract: >
+  This repository provides the analysis, benchmarking scripts, and evaluation
+  workflows used in the NeuroCompass project, including the 5-subject pilot (v1)
+  and 79-subject algorithmic assessment (v2). It includes Dice/HD95/ASSD metrics,
+  FSL BET comparisons, reproducible pipelines, and result summaries. The core
+  implementation of NeuroCompass is intentionally withheld until completion of
+  gold-standard, expert-annotated validation (v3).
+
+version: "v2"
+
+preferred-citation:
+  type: article
+  title: "A GPU-Accelerated Brain Extraction Tool: Pilot Implementation and Preliminary Comparative Assessment"
+  authors:
+    - family-names: Chen
+      given-names: Jiale
+      orcid: "https://orcid.org/0009-0008-3902-9675"
+  journal: "bioRxiv"
+  year: 2025
+  notes: "Preprint, version 1.0. Analysis reproduced in this repository."

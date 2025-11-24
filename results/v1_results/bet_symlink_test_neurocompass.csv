@@ -1,0 +1,6 @@
+subject,t1w_path,threshold,processing_time,brain_voxels,brain_volume_mm3,centroid_x,centroid_y,centroid_z,bbox_min_x,bbox_min_y,bbox_min_z,bbox_max_x,bbox_max_y,bbox_max_z
+sub-001,/mnt/e/TFSI/openneuro/ds003346/sub-001/anat/sub-001_T1w.nii.gz,0.500000,12.185313,676683,380637.828,86.419,114.813,198.564,36,40,120,141,193,272
+sub-002,/mnt/e/TFSI/openneuro/ds003346/sub-002/anat/sub-002_T1w.nii.gz,0.500000,10.790227,915922,515202.586,88.412,141.368,175.087,31,66,99,144,219,248
+sub-003,/mnt/e/TFSI/openneuro/ds003346/sub-003/anat/sub-003_T1w.nii.gz,0.500000,13.342135,690607,388465.251,88.402,117.143,146.174,37,45,71,137,195,212
+sub-004,/mnt/e/TFSI/openneuro/ds003346/sub-004/anat/sub-004_T1w.nii.gz,0.500000,10.381966,813551,457624.131,87.510,129.839,146.759,36,53,67,137,211,223
+sub-005,/mnt/e/TFSI/openneuro/ds003346/sub-005/anat/sub-005_T1w.nii.gz,0.500000,10.894069,861834,484780.144,88.567,117.462,181.084,37,42,102,141,198,258

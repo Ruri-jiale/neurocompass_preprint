@@ -1,0 +1,92 @@
+{
+  "subjects": [
+    {
+      "subject": "sub-003",
+      "dice": 0.8680513195217863,
+      "hd95_mm": 22.696365356445312,
+      "assd_mm": 6.426695823669434,
+      "volume_ratio": 1.0364896814265678,
+      "nc_gpu_time_s": 5.91415,
+      "fsl_cpu_time_s": 4.072063207626343,
+      "nc_cpu_time_s": 13.342135
+    },
+    {
+      "subject": "sub-001",
+      "dice": 0.8190537488904993,
+      "hd95_mm": 37.12143402099609,
+      "assd_mm": 10.027915000915527,
+      "volume_ratio": 1.0467034649807363,
+      "nc_gpu_time_s": 6.477124,
+      "fsl_cpu_time_s": 9.521763801574709,
+      "nc_cpu_time_s": 12.185313
+    },
+    {
+      "subject": "sub-005",
+      "dice": 0.887396611696366,
+      "hd95_mm": 32.20636749267578,
+      "assd_mm": 7.6252946853637695,
+      "volume_ratio": 1.040223882792504,
+      "nc_gpu_time_s": 6.29517,
+      "fsl_cpu_time_s": 3.943049669265747,
+      "nc_cpu_time_s": 10.894069
+    },
+    {
+      "subject": "sub-004",
+      "dice": 0.8797369901209315,
+      "hd95_mm": 28.3427677154541,
+      "assd_mm": 7.0419511795043945,
+      "volume_ratio": 1.0138304657185395,
+      "nc_gpu_time_s": 6.134166,
+      "fsl_cpu_time_s": 4.252448081970215,
+      "nc_cpu_time_s": 10.381966
+    },
+    {
+      "subject": "sub-002",
+      "dice": 0.8419869655487969,
+      "hd95_mm": 25.353721618652344,
+      "assd_mm": 6.9349684715271,
+      "volume_ratio": 1.0356993469983788,
+      "nc_gpu_time_s": 5.953035,
+      "fsl_cpu_time_s": 7.019828796386719,
+      "nc_cpu_time_s": 10.790227
+    }
+  ],
+  "summary": {
+    "dice": {
+      "mean": 0.859245127155676,
+      "std": 0.028298244568012203,
+      "median": 0.8680513195217863,
+      "min": 0.8190537488904993,
+      "max": 0.887396611696366
+    },
+    "hd95_mm": {
+      "mean": 29.14413124084473,
+      "std": 5.692049806794101,
+      "median": 28.3427677154541,
+      "min": 22.696365356445312,
+      "max": 37.12143402099609
+    },
+    "assd_mm": {
+      "mean": 7.611365032196045,
+      "std": 1.4164297867445195,
+      "median": 7.0419511795043945,
+      "min": 6.426695823669434,
+      "max": 10.027915000915527
+    },
+    "volume_ratio": {
+      "mean": 1.0345893683833451,
+      "std": 0.012392279562623782,
+      "median": 1.0364896814265678,
+      "min": 1.0138304657185395,
+      "max": 1.0467034649807363
+    }
+  },
+  "sources": {
+    "dice_csv": "results/v1_results/dice_evaluation_results.csv",
+    "dice_csv_sha256": "70c1c4d19f30fa81efcc489b2c2c4ff595d54e8293880354a0c5cbabd0babbc0",
+    "timing_csv": "results/v1_results/unified_bet_benchmark_results.csv",
+    "timing_csv_sha256": "c8d0c3412bf7c694531ed902cf32a64a0b43e3d5650fd35e7a2b9fcdaf470b9b",
+    "cpu_only_csv": "results/v1_results/bet_symlink_test_neurocompass.csv",
+    "cpu_only_csv_sha256": "47884dc806973e94034e56de6d27cf07e57a645221d5c14f341a4184d6b8e9ef"
+  }
+}
