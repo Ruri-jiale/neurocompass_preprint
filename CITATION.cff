@@ -1,7 +1,9 @@
 cff-version: 1.2.0
 title: "NeuroCompass Preprint Repository: Analysis and Benchmarking Framework"
-message: "If you use the analysis scripts, metrics, or results from this repository, please cite the NeuroCompass preprint."
+message: "If you use the analysis scripts, metrics, or results from this repository, please cite the archived Zenodo record."
 type: software
+doi: 10.5281/zenodo.17725322
+url: "https://doi.org/10.5281/zenodo.17725322"
 
 authors:
   - family-names: Chen
@@ -14,22 +16,43 @@ repository-code: "https://github.com/Ruri-jiale/neurocompass_preprint"
 license: "MIT"
 
 abstract: >
-  This repository provides the analysis, benchmarking scripts, and evaluation
-  workflows used in the NeuroCompass project, including the 5-subject pilot (v1)
-  and 79-subject algorithmic assessment (v2). It includes Dice/HD95/ASSD metrics,
-  FSL BET comparisons, reproducible pipelines, and result summaries. The core
-  implementation of NeuroCompass is intentionally withheld until completion of
-  gold-standard, expert-annotated validation (v3).
+  This repository provides the publicly released reproducibility and analysis
+  package for NeuroCompass, including all materials supporting the Version 1
+  (5-subject pilot) study. It contains Dice/HD95/ASSD metric computations,
+  benchmarking scripts, configuration files, result summaries, and manuscript
+  assets required to fully reproduce the v1 pilot results. The Version 2
+  (79-subject cohort) analysis has been completed internally and will be
+  published as a subsequent Zenodo version once the extended manuscript is
+  finalized. The core PyTorch/SciPy implementation of NeuroCompass is withheld
+  until gold-standard, expert-annotated validation is complete (planned v3).
 
-version: "v2"
+version: "v1"
+
+references:
+  - type: dataset
+    title: "NeuroCompass — GPU-Accelerated Brain Extraction (Preprint Reproducibility Repository)"
+    doi: 10.5281/zenodo.17725322
+    url: "https://doi.org/10.5281/zenodo.17725322"
+    publisher: "Zenodo"
+    year: 2025
+    authors:
+      - family-names: Chen
+        given-names: Jiale
+        orcid: "https://orcid.org/0009-0008-3902-9675"
+    notes: "Public evidence snapshot for the Version 1 analysis; Version 2 will be released after manuscript submission."
 
 preferred-citation:
-  type: article
-  title: "A GPU-Accelerated Brain Extraction Tool: Pilot Implementation and Preliminary Comparative Assessment"
+  type: dataset
+  title: "NeuroCompass — GPU-Accelerated Brain Extraction (Preprint Reproducibility Repository)"
+  version: "v1 public analysis snapshot"
+  doi: 10.5281/zenodo.17725322
+  url: "https://doi.org/10.5281/zenodo.17725322"
+  publisher: "Zenodo"
+  year: 2025
+  notes: "Primary public record for the Version 1 reproducibility materials; Version 2 will follow in a later Zenodo version."
   authors:
     - family-names: Chen
       given-names: Jiale
+      affiliation: "Independent Researcher"
+      email: "jlchen7080@gmail.com"
       orcid: "https://orcid.org/0009-0008-3902-9675"
-  journal: "bioRxiv"
-  year: 2025
-  notes: "Preprint, version 1.0. Analysis reproduced in this repository."
